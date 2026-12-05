@@ -5,7 +5,6 @@ declare(strict_types=1);
 /**
  * Box.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
@@ -24,7 +23,6 @@ use Com\Tecnick\Pdf\Page\Exception as PageException;
 /**
  * Com\Tecnick\Pdf\Page\Box
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * TransparencyGroupModeTest.php
  *
- * @since     2026-07-17
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Pdf\Page\TransparencyGroupMode;
 /**
  * TransparencyGroupMode enum test
  *
- * @since     2026-07-17
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>

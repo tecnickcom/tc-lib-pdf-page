@@ -3,7 +3,6 @@
 /**
  * TestUtil.php
  *
- * @since     2020-12-19
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * Shared base class for the test suite: encryption stub and assertion helpers.
  *
- * @since     2020-12-19
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>

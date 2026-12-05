@@ -3,7 +3,6 @@
 /**
  * SettingsTest.php
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test;
 /**
  * Settings class test
  *
- * @since     2011-05-23
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>

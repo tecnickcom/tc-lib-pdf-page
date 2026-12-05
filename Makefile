@@ -1,6 +1,5 @@
 # Makefile
 #
-# @since       2015-05-14
 # @category    Library
 # @package     PdfPage
 # @author      Nicola Asuni <info@tecnick.com>

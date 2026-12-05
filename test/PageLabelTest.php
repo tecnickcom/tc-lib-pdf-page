@@ -3,7 +3,6 @@
 /**
  * PageLabelTest.php
  *
- * @since     2026-11-28
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use PHPUnit\Framework\Attributes\DataProvider;
 /**
  * Page label data.
  *
- * @since     2026-11-28
  * @category  Library
  * @package   PdfPage
  * @author    Nicola Asuni <info@tecnick.com>
