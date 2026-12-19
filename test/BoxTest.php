@@ -273,4 +273,26 @@ class BoxTest extends TestUtil
         ]);
         $this->assertSame(['llx' => 45.0, 'lly' => -18.0, 'urx' => 315.0, 'ury' => 240.0], $box);
     }
+
+    public function testClampBoxIsAvailableStatically(): void
+    {
+        $bounds = ['llx' => 0.0, 'lly' => 0.0, 'urx' => 420.0, 'ury' => 300.0];
+
+        $inside = \Com\Tecnick\Pdf\Page\Box::clampBox([
+            'llx' => -35.0,
+            'lly' => 12.0,
+            'urx' => 460.0,
+            'ury' => 330.0,
+        ], $bounds);
+        $this->assertSame(['llx' => 0.0, 'lly' => 12.0, 'urx' => 420.0, 'ury' => 300.0], $inside);
+
+        // a box outside the bounds collapses onto their nearest edge
+        $outside = \Com\Tecnick\Pdf\Page\Box::clampBox([
+            'llx' => 500.0,
+            'lly' => 350.0,
+            'urx' => 640.0,
+            'ury' => 410.0,
+        ], $bounds);
+        $this->assertSame(['llx' => 420.0, 'lly' => 300.0, 'urx' => 420.0, 'ury' => 300.0], $outside);
+    }
 }

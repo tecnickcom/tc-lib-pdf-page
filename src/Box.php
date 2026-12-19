@@ -363,12 +363,12 @@ abstract class Box extends \Com\Tecnick\Pdf\Page\Mode
     /**
      * Clamp a page box inside the given bounding box.
      *
-     * @param PageDataBox $box    Page box to clamp.
-     * @param PageDataBox $bounds Bounding box.
+     * @param PageBox $box    Page box to clamp.
+     * @param PageBox $bounds Bounding box.
      *
-     * @return PageDataBox Clamped page box.
+     * @return PageBox Clamped page box.
      */
-    protected function clampBox(array $box, array $bounds): array
+    public static function clampBox(array $box, array $bounds): array
     {
         $box['llx'] = \min(\max($box['llx'], $bounds['llx']), $bounds['urx']);
         $box['urx'] = \min(\max($box['urx'], $bounds['llx']), $bounds['urx']);
@@ -402,7 +402,9 @@ abstract class Box extends \Com\Tecnick\Pdf\Page\Mode
                 continue;
             }
 
-            $box[$type] = $this->clampBox($dims, $media);
+            $clamped = self::clampBox($dims, $media);
+            $clamped['bci'] = $dims['bci'];
+            $box[$type] = $clamped;
         }
 
         return $box;
