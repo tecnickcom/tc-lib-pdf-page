@@ -258,9 +258,9 @@ class BoxTest extends TestUtil
         $box = $dims['MediaBox'] ?? [];
 
         $this->assertSame(50.0, $box['llx'] ?? null);
-        $this->assertSame(100.0, $box['lly'] ?? null);
-        $this->assertSame(100.0, $box['urx'] ?? null);
-        $this->assertSame(200.0, $box['ury'] ?? null);
+        $this->assertSame(100.0, $box['lly']);
+        $this->assertSame(100.0, $box['urx']);
+        $this->assertSame(200.0, $box['ury']);
     }
 
     public function testOrderBoxCornersIsAvailableStatically(): void
