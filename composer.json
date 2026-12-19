@@ -26,8 +26,8 @@
   "require": {
     "php": "^8.2",
     "ext-zlib": "*",
-    "tecnickcom/tc-lib-color": "~3.2.4",
-    "tecnickcom/tc-lib-pdf-encrypt": "~2.12.8"
+    "tecnickcom/tc-lib-color": "~3.2.5",
+    "tecnickcom/tc-lib-pdf-encrypt": "~2.12.9"
   },
   "minimum-stability": "stable",
   "prefer-stable": true,
