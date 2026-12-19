@@ -101,7 +101,7 @@ class SettingsTest extends TestUtil
         $data = [];
         $page->sanitizeTime($data);
         $this->assertArrayHasKey('time', $data);
-        $this->assertNotEmpty($data['time'] ?? null);
+        $this->assertGreaterThan(0, $data['time'] ?? 0);
 
         $data = [
             'time' => -1,
