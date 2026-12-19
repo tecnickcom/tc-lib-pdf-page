@@ -329,7 +329,7 @@ abstract class Box extends \Com\Tecnick\Pdf\Page\Mode
             throw new PageException('unknown page box type: ' . $type);
         }
 
-        $dims[$type] = $this->orderBoxCorners([
+        $dims[$type] = self::orderBoxCorners([
             'llx' => $llx,
             'lly' => $lly,
             'urx' => $urx,
@@ -347,7 +347,7 @@ abstract class Box extends \Com\Tecnick\Pdf\Page\Mode
      *
      * @return PageBox Page box with ordered corners.
      */
-    protected function orderBoxCorners(array $box): array
+    public static function orderBoxCorners(array $box): array
     {
         if ($box['llx'] > $box['urx']) {
             [$box['llx'], $box['urx']] = [$box['urx'], $box['llx']];
@@ -464,7 +464,7 @@ abstract class Box extends \Com\Tecnick\Pdf\Page\Mode
                 throw new PageException('unknown page box type: ' . $type);
             }
 
-            $ordered = $this->orderBoxCorners([
+            $ordered = self::orderBoxCorners([
                 'llx' => $dims['llx'] ?? 0.0,
                 'lly' => $dims['lly'] ?? 0.0,
                 'urx' => $dims['urx'] ?? 0.0,

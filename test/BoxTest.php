@@ -262,4 +262,15 @@ class BoxTest extends TestUtil
         $this->assertSame(100.0, $box['urx'] ?? null);
         $this->assertSame(200.0, $box['ury'] ?? null);
     }
+
+    public function testOrderBoxCornersIsAvailableStatically(): void
+    {
+        $box = \Com\Tecnick\Pdf\Page\Box::orderBoxCorners([
+            'llx' => 315.0,
+            'lly' => 240.0,
+            'urx' => 45.0,
+            'ury' => -18.0,
+        ]);
+        $this->assertSame(['llx' => 45.0, 'lly' => -18.0, 'urx' => 315.0, 'ury' => 240.0], $box);
+    }
 }
