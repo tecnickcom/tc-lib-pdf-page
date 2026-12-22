@@ -14,13 +14,13 @@ URL:       https://github.com/%{gh_owner}/%{gh_project}
 
 BuildArch: noarch
 
-Requires:  php(language) >= 8.2.0
+Requires:  php(language) >= 8.3.0
 Requires:  php-date
 Requires:  php-zlib
 Requires:  php-composer(%{c_vendor}/tc-lib-color) < 4.0.0
-Requires:  php-composer(%{c_vendor}/tc-lib-color) >= 3.2.5
+Requires:  php-composer(%{c_vendor}/tc-lib-color) >= 3.3.0
 Requires:  php-composer(%{c_vendor}/tc-lib-pdf-encrypt) < 3.0.0
-Requires:  php-composer(%{c_vendor}/tc-lib-pdf-encrypt) >= 2.12.9
+Requires:  php-composer(%{c_vendor}/tc-lib-pdf-encrypt) >= 2.13.0
 
 Provides:  php-composer(%{c_vendor}/%{gh_project}) = %{version}
 Provides:  php-%{gh_project} = %{version}

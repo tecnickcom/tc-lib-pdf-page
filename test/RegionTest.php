@@ -407,6 +407,7 @@ class RegionTest extends TestUtil
             public bool $forceSanitizePageId = false;
             public int $forcedPid = 0;
 
+            #[\Override]
             protected function sanitizePageID(int $pid = -1): int
             {
                 if ($this->forceSanitizePageId) {

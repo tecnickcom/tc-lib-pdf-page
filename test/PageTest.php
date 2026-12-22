@@ -30,7 +30,7 @@ class PageTest extends TestUtil
     /**
      * PDF marker for the per-page transparency group.
      */
-    private const TRANSPARENCY_GROUP = '/Group << /Type /Group /S /Transparency /CS /DeviceRGB >>';
+    private const string TRANSPARENCY_GROUP = '/Group << /Type /Group /S /Transparency /CS /DeviceRGB >>';
 
     /**
      * @throws \Com\Tecnick\Pdf\Page\Exception
